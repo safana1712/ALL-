@@ -54,5 +54,5 @@ Project Highlights
 
 Interested in hiring me for custom LaTeX typesetting, university report formatting, or technical manual design? Let's connect!
 
-* **Email:** your.email@example.com
-* **GitHub:** [github.com/yourusername](https://github.com)
+* **Email:** safanas.dev@gmail.com
+
